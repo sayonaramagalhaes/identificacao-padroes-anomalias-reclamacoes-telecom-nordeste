@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.vscode/
+
+# Arquivos locais e segredos
+.env
+.env.*
+*.log
+/artigo_material/PROMPT_PARA_IA.md
+
+# Fontes brutas muito grandes; mantenha-as localmente ou use Git LFS
+/Acessos_Banda_Larga_Fixa_*.csv
+/Densidade_Banda_Larga_Fixa.csv
+/acessos_telefonia_movel.zip
+/reclamacoes.csv
+/reclamacoes_contexto.csv
+
+# Saida duplicada na raiz; a versao usada pelo pipeline fica em data/processed/
+/reclamacoes_ne_mensal.csv
